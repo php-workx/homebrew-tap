@@ -5,21 +5,21 @@
 class Fuse < Formula
   desc "A local firewall for AI agent commands"
   homepage "https://github.com/php-workx/fuse"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/php-workx/fuse/releases/download/v0.1.2/fuse_darwin_amd64.tar.gz"
-      sha256 "f7814d696cec10ab898908f72d2fff2848332e43c387e004e39f3a90d9c916a1"
+      url "https://github.com/php-workx/fuse/releases/download/v0.1.3/fuse_darwin_amd64.tar.gz"
+      sha256 "dcb476c150af6ef5b43cd72e5770b5cd970a86aec3a67c342e7a9cb716dd7b77"
 
       define_method(:install) do
         bin.install "fuse"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/php-workx/fuse/releases/download/v0.1.2/fuse_darwin_arm64.tar.gz"
-      sha256 "16584ac9eecc0d8e434a03daa4790b030122a2db66b30ec6a392becbacacca0c"
+      url "https://github.com/php-workx/fuse/releases/download/v0.1.3/fuse_darwin_arm64.tar.gz"
+      sha256 "67ba8de0c3343f6127a69f683f271d9f6c7dc08419e505028491fadb3fbd12ca"
 
       define_method(:install) do
         bin.install "fuse"
@@ -29,15 +29,15 @@ class Fuse < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/php-workx/fuse/releases/download/v0.1.2/fuse_linux_amd64.tar.gz"
-      sha256 "e628dd46f4e5a242ee1b7d1268903ba563154fdfee491df656b93e1914b52ee7"
+      url "https://github.com/php-workx/fuse/releases/download/v0.1.3/fuse_linux_amd64.tar.gz"
+      sha256 "09cffbdba4f428ce199879f0a7ddd22285ca2d72e18a2473ba0f68ed5eab3303"
       define_method(:install) do
         bin.install "fuse"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/php-workx/fuse/releases/download/v0.1.2/fuse_linux_arm64.tar.gz"
-      sha256 "b75ed841f6d87725e900f4f5317fb6114f28783d3486044f60e3ddcc75409001"
+      url "https://github.com/php-workx/fuse/releases/download/v0.1.3/fuse_linux_arm64.tar.gz"
+      sha256 "1027705ba4dc2771dfed7c19de804c2981a49b055e344b2eee3f20571275a936"
       define_method(:install) do
         bin.install "fuse"
       end
